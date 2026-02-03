@@ -1,0 +1,118 @@
+:root {
+  --red: #d52b1e;
+  --dark: #222;
+  --light: #f9f9f9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+header {
+  background: white;
+  border-bottom: 2px solid var(--red);
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+h1, h2 {
+  margin-bottom: 1rem;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.contact {
+  background: white;
+  padding: 1.5rem;
+  border-left: 4px solid var(--red);
+  border-radius: 4px;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: white;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .menu {
+	display: none;
+	flex-direction: column;
+	background: white;
+	position: absolute;
+	top: 70px;
+	right: 1rem;
+	border: 1px solid #ddd;
+	padding: 1rem;
+	border-radius: 6px;
+  }
+
+  .menu.open {
+	display: flex;
+  }
+
+  .hamburger {
+	display: block;
+  }
+}
